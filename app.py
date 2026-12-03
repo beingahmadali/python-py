@@ -1,5 +1,7 @@
-print("Hello World to PYTHON!")
-a = 15
-b= 5
-print(a+b)
-print(a*b)
+name = input("Enter Student Name: ")
+roll_number = input("Enter Roll Number: ")
+department = input("Enter Department: ")
+print("\nStudent Information")
+print("Name:", name)
+print("Roll Number:", roll_number)
+print("Department:", department)
